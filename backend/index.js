@@ -14,7 +14,8 @@ const uri = process.env.MONGO_URL;
 const app = express();
 
 /* ✅ MIDDLEWARES (VERY IMPORTANT) */
-app.use(cors({ origin: "http://localhost:3000" }));
+app.use(cors());
+
 app.use(express.json());
 
 /* ✅ TEST ROUTE */
