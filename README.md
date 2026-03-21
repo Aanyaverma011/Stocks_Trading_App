@@ -16,13 +16,6 @@ Database: MongoDB
 Visualization: Chart libraries
 API Handling: Axios
 
-## Features
-- View stock holdings and positions
-- Interactive charts for holdings
-- Backend REST APIs for data
-- MongoDB Atlas cloud database
-- CORS fixed for frontend-backend communication
-
 #⚙️ Installation & Setup
 1️⃣ Clone the Repository
 git clone https://github.com/your-username/your-repo-name.git
